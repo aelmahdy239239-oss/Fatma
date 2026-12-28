@@ -1538,7 +1538,7 @@
     let H = 0;
     let DPR = 1;
 
-    const POOL = "FATMAFLOWERS";
+    const POOL = "FATMA";
     const PALETTE = [
       "#fff6ec",
       "#fff6ec",      "#fff6ec",
