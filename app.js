@@ -991,43 +991,6 @@
 
 
   /* ---------------------------------------------------------
-     since we met — 15 Oct 2023, 9:35 PM
-     --------------------------------------------------------- */
-
-  (function since() {
-    if (!$("sDays")) return;
-
-    const FROM = new Date(2023, 9, 15, 21, 35, 0);
-    const dEl = $("sDays");
-    const hEl = $("sHours");
-    const mEl = $("sMinutes");
-    const sEl = $("sSeconds");
-    const tEl = $("sTotalMinutes");
-    const pad = (n) => String(n).padStart(2, "0");
-
-    function tick() {
-      const now = new Date();
-      if (now < FROM) return;
-      let rest = Math.floor((now - FROM) / 1000);
-      const days = Math.floor(rest / 86400);
-      rest -= days * 86400;
-      const hours = Math.floor(rest / 3600);
-      rest -= hours * 3600;
-      const mins = Math.floor(rest / 60);
-      const secs = rest - mins * 60;
-
-      dEl.textContent = days.toLocaleString("en-US");
-      hEl.textContent = pad(hours);
-      mEl.textContent = pad(mins);
-      sEl.textContent = pad(secs);
-      if (tEl) tEl.textContent = Math.floor((now - FROM) / 60000).toLocaleString("en-US");
-    }
-
-    tick();
-    setInterval(tick, 1000);
-  })();
-
-  /* ---------------------------------------------------------
      message of the day
      --------------------------------------------------------- */
 
@@ -1559,7 +1522,7 @@
 
   /* =========================================================
      MATRIX HEART
-     letters fall · gather into SALMA · become a heart
+     letters fall · gather into FATMA · become a heart
      ========================================================= */
 
   (function matrixHeart() {
@@ -1575,7 +1538,7 @@
     let H = 0;
     let DPR = 1;
 
-    const POOL = "SALMAILOVEYOU";
+    const POOL = "FATMAILOVEYOU";
     const PALETTE = [
       "#fff6ec",
       "#fff6ec",      "#fff6ec",
@@ -1712,7 +1675,7 @@
     function build() {
       const count = W < 400 ? 780 : 1080;
       heartPts = buildHeartPoints(count);
-      textPts = buildTextPoints("SALMA", "900", '"Cairo", sans-serif', W * 0.92, H * 0.47, count);
+      textPts = buildTextPoints("FATMA", "900", '"Cairo", sans-serif', W * 0.92, H * 0.47, count);
 
       particles = [];
       for (let i = 0; i < count; i++) {
@@ -1880,7 +1843,7 @@
           "rgba(255,77,109,0.95)",
         );
         drawSpaced(
-          "SALMA",
+          "FATMA",
           W / 2,
           H * 0.535,
           Math.round(W * 0.09),
@@ -1927,7 +1890,7 @@
       });
       ctx.globalAlpha = 1;
       drawSpaced("I LOVE YOU", W / 2, H * 0.435, Math.round(W * 0.048), "700", '"Cairo", sans-serif', W * 0.013, 1, "#fff8f2", "rgba(255,77,109,0.95)");
-      drawSpaced("SALMA", W / 2, H * 0.535, Math.round(W * 0.09), "900", '"Cairo", sans-serif', W * 0.006, 1, "#ffd166", "rgba(255,209,102,0.95)");
+      drawSpaced("FATMA", W / 2, H * 0.535, Math.round(W * 0.09), "900", '"Cairo", sans-serif', W * 0.006, 1, "#ffd166", "rgba(255,209,102,0.95)");
     }
 
     let started = false;
