@@ -153,14 +153,14 @@
     let tries = 0;
 
     const KEYS = [
-      "2662010",
-      "26062010",
-      "20100626",
-      "2010626",
-      "6262010",
-      "06262010",
-      "20102606",
-      "2010266",
+      "132010",
+      "01032010",
+      "20100301",
+      "201031",
+      "1032010",
+      "3012010",
+      "03012010",
+      "20100103",
     ];
 
     const normalize = (raw) =>
@@ -178,7 +178,7 @@
       card.classList.add("shake");
       tries++;
       if (tries >= 3 && hintEl) {
-        hintEl.innerHTML = "المفتاح: <b>26 / 6 / 2010</b>";
+        hintEl.innerHTML = "المفتاح: <b>1 / 3 / 2010</b>";
       }
     };
 
@@ -207,13 +207,13 @@
   })();
 
   /* ---------------------------------------------------------
-     counter — calendar accurate, since 26 Jun 2010
+     counter — calendar accurate, since 1 Mar 2010
      --------------------------------------------------------- */
 
   (function counter() {
     if (!$("cYears")) return;
 
-    const FROM = new Date(2010, 5, 26, 0, 0, 0);
+    const FROM = new Date(2010, 2, 1, 0, 0, 0);
     const el = {
       years: $("cYears"),
       months: $("cMonths"),
