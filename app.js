@@ -1889,8 +1889,7 @@
         ctx.fillText(p.ch, p.x, p.y);
       });
       ctx.globalAlpha = 1;
-      drawSpaced("I LOVE YOU", W / 2, H * 0.435, Math.round(W * 0.048), "700", '"Cairo", sans-serif', W * 0.013, 1, "#fff8f2", "rgba(255,77,109,0.95)");
-      drawSpaced("FATMA", W / 2, H * 0.535, Math.round(W * 0.09), "900", '"Cairo", sans-serif', W * 0.006, 1, "#ffd166", "rgba(255,209,102,0.95)");
+      drawSpaced("FATMA", W / 2, H * 0.485, Math.round(W * 0.09), "900", '"Cairo", sans-serif', W * 0.006, 1, "#ffd166", "rgba(255,209,102,0.95)");
     }
 
     let started = false;
