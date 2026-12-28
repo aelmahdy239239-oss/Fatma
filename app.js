@@ -1831,21 +1831,9 @@
         ctx.fillRect(0, 0, W, H);
 
         drawSpaced(
-          "I LOVE YOU",
-          W / 2,
-          H * 0.435,
-          Math.round(W * 0.048),
-          "700",
-          '"Cairo", sans-serif',
-          W * 0.013,
-          innerA,
-          "#fff8f2",
-          "rgba(255,77,109,0.95)",
-        );
-        drawSpaced(
           "FATMA",
           W / 2,
-          H * 0.535,
+          H * 0.485,
           Math.round(W * 0.09),
           "900",
           '"Cairo", sans-serif',
